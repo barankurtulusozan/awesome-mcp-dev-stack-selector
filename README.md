@@ -13,7 +13,7 @@
   <a href="https://github.com/awesome-mcp-dev-stack-selector/awesome-mcp-dev-stack-selector/actions"><img src="https://github.com/awesome-mcp-dev-stack-selector/awesome-mcp-dev-stack-selector/actions/workflows/validate-pr.yml/badge.svg" alt="Build & Validate"></a>
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Protocol--v1.0-6b4fbb.svg" alt="MCP Protocol v1.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
-  <a href="#-apps-directory-29-verified-entries"><img src="https://img.shields.io/badge/FOSS--Apps-29-brightgreen.svg" alt="Apps Count"></a>
+  <a href="#-apps-directory-30-verified-entries"><img src="https://img.shields.io/badge/FOSS--Apps-30-brightgreen.svg" alt="Apps Count"></a>
 </p>
 
 ---
@@ -211,7 +211,7 @@ flowchart TD
 
 ---
 
-## 📚 Apps Directory (29 Verified Entries)
+## 📚 Apps Directory (30 Verified Entries)
 
 ### 🛠️ Developer Tools & IDEs
 
@@ -234,6 +234,7 @@ flowchart TD
 | [**Jan**](https://jan.ai) | `AGPL-3.0` | Rethinking the AI Desktop Client | `local-llm` `offline-usable` `openai-api-compatibility` | ~chatgpt-desktop~ | `brew install --cask jan` |
 | [**LibreChat**](https://www.librechat.ai) | `MIT` | Enhanced ChatGPT Clone with Multi-Provider Support | `multi-provider-llm` `self-hosting` `plugin-system` | ~chatgpt~ | `docker run -p 3080:3080 ghcr.io/danny-avila/librechat:latest` |
 | [**LM Studio**](https://lmstudio.ai) | `Proprietary-Free` | Discover, download, and run local LLMs offline on Mac, Windows, and Linux | `local-llm` `gui-chat` `model-downloader` | ~chatgpt-desktop~ | `brew install lm-studio` |
+| [**MartLLM Claude Plugin**](https://martllm.com/docs/mcp) | `MIT` | Claude Code plugin for product photos and short ad clips | `image-generation` `video-generation` `cost-quote-preview` | — | — |
 | [**Ollama**](https://ollama.com) | `MIT` | Get up and running with Llama 3, Mistral, and other large language models locally | `local-llm` `openai-api` `gpu-acceleration` | ~openai-api~ | `brew install ollama` |
 | [**Open WebUI**](https://openwebui.com) | `MIT` | Self-Hosted WebUI for LLMs and Ollama | `local-llm` `self-hosting` `document-indexing` | ~chatgpt~ | `docker run -p 3000:8080 ghcr.io/open-webui/open-webui:main` |
 

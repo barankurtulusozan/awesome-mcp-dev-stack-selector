@@ -1,0 +1,44 @@
+{
+  "id": "martllm",
+  "name": "MartLLM Claude Plugin",
+  "tagline": "Claude Code plugin for product photos and short ad clips",
+  "description": "MIT-licensed Claude Code plugin that turns a product URL or prompt into product shots and short video ads through the MartLLM API, quoting the cost of each call before it runs. Install the CLI with npm install -g martllm, then add the plugin inside Claude with /plugin install martllm@martllm-claude-plugin. The macOS install command is the same, but their validator only permits brew and docker prefixes on macOS. Needs a MartLLM account because the hosted API has no free tier.",
+  "website": "https://martllm.com/docs/mcp",
+  "repository": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+  "license_spdx": "MIT",
+  "category": "ai-tools",
+  "tags": [
+    "claude-code",
+    "image-generation",
+    "video-generation",
+    "product-photography",
+    "ad-creative"
+  ],
+  "capabilities": [
+    "image-generation",
+    "video-generation",
+    "cost-quote-preview",
+    "claude-code-plugin"
+  ],
+  "platforms": [
+    "Linux"
+  ],
+  "pricing": {
+    "model": "freemium",
+    "has_paid_tier": true,
+    "paid_tier_description": "The plugin is MIT. The hosted API is pay-per-call with no free tier, from $0.0102 per image and $0.051 per 5s clip."
+  },
+  "privacy": {
+    "telemetry": false,
+    "offline_usable": false,
+    "cloud_sync_required": true
+  },
+  "security": {
+    "verified_publisher": true,
+    "last_audit_date": "2026-12-23"
+  },
+  "health_status": "healthy",
+  "installation": {
+    "Linux": "npm install -g martllm"
+  }
+}
